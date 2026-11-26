@@ -44,4 +44,4 @@ MIT
 
 ---
 
-**Author**: [Bohea](https://boheastill.com) — independent industrial software engineer (Shenzhen). Operator HMIs · device integration · machine data into your customer's ERP. More runnable demos & engineering notes on the site.
+**Bottlenecked on high-volume document rendering or Java/Go backend throughput?** I take on targeted backend performance, concurrency, and system-integration engagements → **[hi@boheastill.com](mailto:hi@boheastill.com)** · **[boheastill.com](https://boheastill.com/?r=gh-pdfsplit)**
